@@ -39,9 +39,10 @@ $options = @(
     "macOS Monterey (12.7.6)",
     "macOS Ventura (13.7.8)",
     "macOS Sonoma (14.8.9)",
-    "macOS Sequoia (15.8.3)",
-    "macOS Tahoe (26.7.3)",
+    "macOS Sequoia (15.8.4)",
+    "macOS Tahoe (26.7.4)",
     "Exit"
+)
 )
 )
 )
